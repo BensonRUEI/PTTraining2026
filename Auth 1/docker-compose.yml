@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: ctftraining/owasp2025_auth_1
+    ports:
+      - "127.0.0.1:8092:80"
+    environment:
+      - FLAG=CTFTraining{weak_password_brute_force}

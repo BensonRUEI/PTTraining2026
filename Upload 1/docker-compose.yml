@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: ctftraining/owasp2025_upload_1
+    ports:
+      - "127.0.0.1:8093:80"
+    environment:
+      - FLAG=CTFTraining{arbitrary_file_upload_webshell}

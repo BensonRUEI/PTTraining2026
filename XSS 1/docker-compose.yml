@@ -1,0 +1,11 @@
+services:
+  web:
+    build: .
+    image: ctftraining/owasp2025_xss_1
+    ports:
+      - "127.0.0.1:8088:80"
+    environment:
+      - FLAG=CTFTraining{stored_xss_cookie_stealing}
+    # 讓容器內的機器人瀏覽器能以 host.docker.internal 連回「你的 Kali 主機」監聽端
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

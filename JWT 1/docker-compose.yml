@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: ctftraining/owasp2025_jwt_1
+    ports:
+      - "127.0.0.1:8096:5000"
+    environment:
+      - FLAG=CTFTraining{jwt_weak_secret_forged_admin}

@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: ctftraining/owasp2025_gitleak_1
+    ports:
+      - "127.0.0.1:8095:80"
+    environment:
+      - FLAG=CTFTraining{git_leak_history_recovery}

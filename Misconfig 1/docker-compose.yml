@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: ctftraining/owasp2025_misconfig_1
+    ports:
+      - "127.0.0.1:8091:80"
+    environment:
+      - FLAG=CTFTraining{security_misconfiguration_backup_leak}

@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: ctftraining/owasp2025_accesscontrol_1
+    ports:
+      - "127.0.0.1:8089:80"
+    environment:
+      - FLAG=CTFTraining{idor_broken_access_control}

@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: ctftraining/owasp2025_ssrf_1
+    ports:
+      - "127.0.0.1:8090:80"
+    environment:
+      - FLAG=CTFTraining{ssrf_internal_service_access}

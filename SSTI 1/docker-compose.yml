@@ -1,0 +1,9 @@
+services:
+  web:
+    build: .
+    image: ctftraining/owasp2025_ssti_1
+    ports:
+      - "127.0.0.1:8094:5000"
+    environment:
+      - FLAG=CTFTraining{ssti_jinja2_to_rce}
+      - DECOY=flag_is_not_here_try_rce

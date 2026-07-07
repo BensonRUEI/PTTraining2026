@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: ctftraining/owasp2025_sqli_2
+    ports:
+      - "127.0.0.1:8086:80"
+    environment:
+      - FLAG=CTFTraining{blind_sql_injection_sqlmap}
